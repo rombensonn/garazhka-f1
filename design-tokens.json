@@ -1,0 +1,32 @@
+{
+  "name": "Garazhka F1 Industrial System",
+  "version": "1.0.0",
+  "colors": {
+    "asphalt": "#070706",
+    "pitBlack": "#0D0F0E",
+    "graphite": "#151816",
+    "carbon": "#1F2421",
+    "iron": "#2E3531",
+    "chalk": "#F4EFE3",
+    "metal": "#B4B8AD",
+    "steel": "#7A837C",
+    "signal": "#D33A22",
+    "forge": "#F47C2C",
+    "copper": "#B86A35"
+  },
+  "typography": {
+    "display": "uppercase, 900 weight, compressed line-height",
+    "body": "system sans, calm high-legibility text",
+    "labels": "uppercase, wide tracking, small size"
+  },
+  "shape": {
+    "radius": "6px maximum for panels and inputs",
+    "cut": "diagonal clipped corners for primary industrial controls",
+    "grid": "thin technical rails and cell dividers"
+  },
+  "imagery": {
+    "style": "photoreal industrial auto service photography",
+    "subjects": ["service bay", "welding and exhaust", "diagnostics"],
+    "avoid": ["generic showroom", "stock-like clean garage", "neon cyberpunk"]
+  }
+}
